@@ -1,0 +1,15 @@
+
+
+.dist/
+/CarsharingETL/
+/CarsharingWarehouse/
+/data_t1/
+/data_t2/
+
+# Visual Studio
+.vs/
+[Bb]in/
+[Oo]bj/
+*.user
+*.userosscache
+*.sln.docuser

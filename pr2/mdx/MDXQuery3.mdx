@@ -1,0 +1,10 @@
+WITH  
+
+    MEMBER [Measures].[Wzrost] AS  
+        [Measures].[Rental Fact Count] - ( [DIM DATE].[Month].CurrentMember.PrevMember, [Measures].[Rental Fact Count] ) 
+SELECT  
+    { [Measures].[Rental Fact Count], [Measures].[Wzrost] } ON COLUMNS, 
+    TOPCOUNT( [DIM BRANCH].[Branch Name].[Branch Name].MEMBERS, 5, [Measures].[Wzrost] ) ON ROWS 
+
+FROM [Carsharing DW] 
+WHERE ( [DIM DATE].[Year].&[2018], [DIM DATE].[Month].&[October] ) 

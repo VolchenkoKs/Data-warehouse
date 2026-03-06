@@ -1,0 +1,12 @@
+SELECT  
+    { [Measures].[Rental Fact Count] } ON COLUMNS, 
+
+    NON EMPTY  
+    CROSSJOIN( 
+        [DIM VEHICLE].[Category].[Category].MEMBERS, 
+        [DIM PROMOTION].[Status].[Status].MEMBERS 
+
+    ) ON ROWS 
+
+FROM [Carsharing DW] 
+WHERE ( [DIM DATE].[Year].&[2018] ) 

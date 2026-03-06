@@ -1,0 +1,5 @@
+use CARSHARING;
+GO
+EXEC sp_MSforeachtable "ALTER TABLE ? NOCHECK CONSTRAINT all";
+EXEC sp_MSforeachtable "DELETE FROM ?";
+EXEC sp_MSforeachtable "ALTER TABLE ? WITH CHECK CHECK CONSTRAINT all";

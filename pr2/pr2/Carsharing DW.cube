@@ -1,0 +1,672 @@
+﻿<Cube xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ddl2="http://schemas.microsoft.com/analysisservices/2003/engine/2" xmlns:ddl2_2="http://schemas.microsoft.com/analysisservices/2003/engine/2/2" xmlns:ddl100_100="http://schemas.microsoft.com/analysisservices/2008/engine/100/100" xmlns:ddl200="http://schemas.microsoft.com/analysisservices/2010/engine/200" xmlns:ddl200_200="http://schemas.microsoft.com/analysisservices/2010/engine/200/200" xmlns:ddl300="http://schemas.microsoft.com/analysisservices/2011/engine/300" xmlns:ddl300_300="http://schemas.microsoft.com/analysisservices/2011/engine/300/300" xmlns:ddl400="http://schemas.microsoft.com/analysisservices/2012/engine/400" xmlns:ddl400_400="http://schemas.microsoft.com/analysisservices/2012/engine/400/400" xmlns:ddl500="http://schemas.microsoft.com/analysisservices/2013/engine/500" xmlns:ddl500_500="http://schemas.microsoft.com/analysisservices/2013/engine/500/500" xmlns:dwd="http://schemas.microsoft.com/DataWarehouse/Designer/1.0" dwd:design-time-name="cf74062a-2196-4640-be5b-852e6e833416" xmlns="http://schemas.microsoft.com/analysisservices/2003/engine">
+  <ID>Carsharing DW</ID>
+  <Name>Carsharing DW</Name>
+  <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+  <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+  <Annotations>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramLayout</Name>
+      <Value>
+        <dds xmlns="">
+          <diagram fontclsid="{0BE35203-8F91-11CE-9DE3-00AA004BB851}" mouseiconclsid="{0BE35204-8F91-11CE-9DE3-00AA004BB851}" defaultlayout="MSDDS.Rectilinear" defaultlineroute="MSDDS.Rectilinear" version="7" nextobject="24" scale="100" pagebreakanchorx="0" pagebreakanchory="0" pagebreaksizex="0" pagebreaksizey="0" scrollleft="-9953" scrolltop="-238" gridx="150" gridy="150" marginx="5000" marginy="5000" zoom="84" x="17907" y="12340" backcolor="2039583" defaultpersistence="2" PrintPageNumbersMode="3" PrintMarginTop="0" PrintMarginBottom="635" PrintMarginLeft="0" PrintMarginRight="0" marqueeselectionmode="0" mousepointer="0" snaptogrid="0" autotypeannotation="1" showscrollbars="1" viewpagebreaks="0" donotforceconnectorsbehindshapes="1" backpictureclsid="{00000000-0000-0000-0000-000000000000}">
+            <font>
+              <ddsxmlobjectstreamwrapper binary="01ee00009001b0300100065461686f6d61" />
+            </font>
+            <mouseicon>
+              <ddsxmlobjectstreamwrapper binary="6c74000000000000" />
+            </mouseicon>
+          </diagram>
+          <layoutmanager>
+            <ddsxmlobj />
+          </layoutmanager>
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="DIM_CUSTOMER" left="549" top="11213" logicalid="12" controlid="1" masterid="0" hint1="0" hint2="0" width="3620" height="4826" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobjectstreaminitwrapper binary="000e0000240e0000da120000" />
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dbo_DIM_CUSTOMER" vartype="8" />
+              </ddsxmlobj>
+            </layoutobject>
+            <shape groupshapeid="0" groupnode="0" />
+          </ddscontrol>
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="RENTAL_FACT" left="814" top="4707" logicalid="13" controlid="2" masterid="0" hint1="0" hint2="0" width="3090" height="4106" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobjectstreaminitwrapper binary="000e0000120c00000a100000" />
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dbo_RENTAL_FACT" vartype="8" />
+              </ddsxmlobj>
+            </layoutobject>
+            <shape groupshapeid="0" groupnode="0" />
+          </ddscontrol>
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="DIM_PROMOTION" left="20" top="0" logicalid="14" controlid="3" masterid="0" hint1="0" hint2="0" width="4678" height="2307" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobjectstreaminitwrapper binary="000e00004612000003090000" />
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dbo_DIM_PROMOTION" vartype="8" />
+              </ddsxmlobj>
+            </layoutobject>
+            <shape groupshapeid="0" groupnode="0" />
+          </ddscontrol>
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="DIM_DATE" left="6304" top="5426" logicalid="15" controlid="4" masterid="0" hint1="0" hint2="0" width="3000" height="2667" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobjectstreaminitwrapper binary="000e0000b80b00006b0a0000" />
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dbo_DIM_DATE" vartype="8" />
+              </ddsxmlobj>
+            </layoutobject>
+            <shape groupshapeid="0" groupnode="0" />
+          </ddscontrol>
+          <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="1960" top="8513" logicalid="16" controlid="5" masterid="0" hint1="0" hint2="0" width="799" height="3200" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobj>
+                <polyline endtypedst="6" endtypesrc="3" usercolor="16448250" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+              </ddsxmlobj>
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dataSet.Relations[FK__RENTAL_FA__Id_Cu__440B1D61]" vartype="8" />
+                <property name="Virtual" value="0" vartype="11" />
+                <property name="VisibleAP" value="0" vartype="3" />
+              </ddsxmlobj>
+            </layoutobject>
+            <connector lineroutestyle="MSDDS.Rectilinear" sourceid="1" destid="2" sourceattachpoint="6" destattachpoint="5" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+              <point x="2359" y="11213" />
+              <point x="2359" y="8813" />
+            </connector>
+          </ddscontrol>
+          <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="1960" top="1808" logicalid="17" controlid="6" masterid="0" hint1="0" hint2="0" width="799" height="3199" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobj>
+                <polyline endtypedst="6" endtypesrc="3" usercolor="16448250" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+              </ddsxmlobj>
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dataSet.Relations[FK__RENTAL_FA__Id_Pr__44FF419A]" vartype="8" />
+                <property name="Virtual" value="0" vartype="11" />
+                <property name="VisibleAP" value="0" vartype="3" />
+              </ddsxmlobj>
+            </layoutobject>
+            <connector lineroutestyle="MSDDS.Rectilinear" sourceid="3" destid="2" sourceattachpoint="9" destattachpoint="4" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+              <point x="2359" y="2307" />
+              <point x="2359" y="4707" />
+            </connector>
+          </ddscontrol>
+          <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="3604" top="6360" logicalid="18" controlid="7" masterid="0" hint1="0" hint2="0" width="3000" height="799" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobj>
+                <polyline endtypedst="6" endtypesrc="3" usercolor="16448250" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+              </ddsxmlobj>
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dataSet.Relations[FK__RENTAL_FA__Id_Da__4316F928]" vartype="8" />
+                <property name="Virtual" value="0" vartype="11" />
+                <property name="VisibleAP" value="0" vartype="3" />
+              </ddsxmlobj>
+            </layoutobject>
+            <connector lineroutestyle="MSDDS.Rectilinear" sourceid="4" destid="2" sourceattachpoint="14" destattachpoint="17" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+              <point x="6304" y="6759" />
+              <point x="5104" y="6759" />
+              <point x="5104" y="6760" />
+              <point x="3904" y="6760" />
+            </connector>
+          </ddscontrol>
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="DIM_VEHICLE" left="-5618" top="4321" logicalid="19" controlid="8" masterid="0" hint1="0" hint2="0" width="3150" height="2798" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobjectstreaminitwrapper binary="000e00004e0c0000ee0a0000" />
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dbo_DIM_VEHICLE" vartype="8" />
+              </ddsxmlobj>
+            </layoutobject>
+            <shape groupshapeid="0" groupnode="0" />
+          </ddscontrol>
+          <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="-2768" top="4771" logicalid="20" controlid="9" masterid="0" hint1="0" hint2="0" width="3882" height="799" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobj>
+                <polyline endtypedst="6" endtypesrc="3" usercolor="16448250" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+              </ddsxmlobj>
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dataSet.Relations[FK__RENTAL_FA__Id_Ve__4222D4EF]" vartype="8" />
+                <property name="Virtual" value="0" vartype="11" />
+                <property name="VisibleAP" value="0" vartype="3" />
+              </ddsxmlobj>
+            </layoutobject>
+            <connector lineroutestyle="MSDDS.Rectilinear" sourceid="8" destid="2" sourceattachpoint="13" destattachpoint="10" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+              <point x="-2468" y="5170" />
+              <point x="-827" y="5170" />
+              <point x="-827" y="5110" />
+              <point x="814" y="5110" />
+            </connector>
+          </ddscontrol>
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="DIM_BRANCH" left="-5568" top="272" logicalid="21" controlid="10" masterid="0" hint1="0" hint2="0" width="3276" height="2469" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobjectstreaminitwrapper binary="000e0000cc0c0000a5090000" />
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dbo_DIM_BRANCH" vartype="8" />
+              </ddsxmlobj>
+            </layoutobject>
+            <shape groupshapeid="0" groupnode="0" />
+          </ddscontrol>
+          <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="-5443" top="2242" logicalid="22" controlid="11" masterid="0" hint1="0" hint2="0" width="813" height="2379" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobj>
+                <polyline endtypedst="6" endtypesrc="3" usercolor="16448250" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+              </ddsxmlobj>
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dataSet.Relations[FK__DIM_VEHIC__Branc__3F466844]" vartype="8" />
+                <property name="Virtual" value="0" vartype="11" />
+                <property name="VisibleAP" value="0" vartype="3" />
+              </ddsxmlobj>
+            </layoutobject>
+            <connector lineroutestyle="MSDDS.Rectilinear" sourceid="10" destid="8" sourceattachpoint="1" destattachpoint="0" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+              <point x="-5030" y="2741" />
+              <point x="-5030" y="3531" />
+              <point x="-5143" y="3531" />
+              <point x="-5143" y="4321" />
+            </connector>
+          </ddscontrol>
+        </dds>
+      </Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:ShowFriendlyNames</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:ShowRelationshipNames</Name>
+      <Value>false</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:UseDiagramDefaultLayout</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramViewPortLeft</Name>
+      <Value>-9953</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramViewPortTop</Name>
+      <Value>-238</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramBoundingLeft</Name>
+      <Value>-5618</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramBoundingTop</Name>
+      <Value>0</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramZoom</Name>
+      <Value>84</Value>
+    </Annotation>
+  </Annotations>
+  <LastProcessed>0001-01-01T00:00:00Z</LastProcessed>
+  <State>Unprocessed</State>
+  <Dimensions>
+    <Dimension dwd:design-time-name="a5f5cca1-2d8a-4e27-8e56-47cbdfc5c150">
+      <ID>DIM PROMOTION</ID>
+      <Name>DIM PROMOTION</Name>
+      <DimensionID>DIM PROMOTION</DimensionID>
+      <Attributes>
+        <Attribute dwd:design-time-name="cb46fe08-9e39-401e-b532-d6bfe1c4b7c2">
+          <AttributeID>Id Promotion</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="8d1fe488-cb10-4474-9a4c-5de8f3c1e36a">
+          <AttributeID>Promotion Code</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="8e1ec174-1729-407f-8ac6-a054dd506a32">
+          <AttributeID>Promotion Percent Category</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="8caf4d32-ef8a-4647-902a-98742ee8f326">
+          <AttributeID>Status</AttributeID>
+        </Attribute>
+      </Attributes>
+    </Dimension>
+    <Dimension dwd:design-time-name="f2ffa7c4-3f1c-48ad-956c-b46ac36aea8e">
+      <ID>DIM DATE</ID>
+      <Name>DIM DATE</Name>
+      <DimensionID>DIM DATE</DimensionID>
+      <Attributes>
+        <Attribute dwd:design-time-name="70bc1fb4-92d2-40f0-8e75-1325e546e9a6">
+          <AttributeID>Id Date</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="6fcb7ec2-a970-4709-ba65-952cff3ea631">
+          <AttributeID>Year</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="3f240ce9-f44d-4b16-8890-e3a572503690">
+          <AttributeID>Month</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="8e268850-26d0-4f77-bea0-ace92693ff87">
+          <AttributeID>Date</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="d4e9aa94-ee8d-4c2e-982c-84f7e3999abb">
+          <AttributeID>Month No</AttributeID>
+          <AttributeHierarchyEnabled>false</AttributeHierarchyEnabled>
+        </Attribute>
+      </Attributes>
+      <Hierarchies>
+        <Hierarchy dwd:design-time-name="68588aae-c9c8-4391-9eb5-c4bde022e5f9">
+          <HierarchyID>Hierarchy</HierarchyID>
+        </Hierarchy>
+      </Hierarchies>
+    </Dimension>
+    <Dimension dwd:design-time-name="255b2aa7-b374-49c3-bb00-34fc095b6c8c">
+      <ID>DIM CUSTOMER</ID>
+      <Name>DIM CUSTOMER</Name>
+      <DimensionID>DIM CUSTOMER</DimensionID>
+      <Attributes>
+        <Attribute dwd:design-time-name="6145ab3a-0365-4fd9-be5f-6c4f4f1fd952">
+          <AttributeID>Id Customer</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="b7584f11-06cc-41fe-ab72-b26a6c0bea35">
+          <AttributeID>Customer PESEL</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="c2f4c546-32bd-4a48-8c6e-fc1eec2cd0ad">
+          <AttributeID>Name And Surname</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="fba44eda-f38d-404e-b5e5-f1f5aacc139b">
+          <AttributeID>Age Category</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="08b7c432-fcf4-40cb-9760-ef49653964ce">
+          <AttributeID>Email</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="092d86f0-09f4-44a7-82d7-ad0b0665576b">
+          <AttributeID>Phone</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="6e709cbb-b5a5-485c-9419-b86f93bd26aa">
+          <AttributeID>Registration Date</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="501d654e-65c6-429c-962f-d82d863ece54">
+          <AttributeID>Is Regular Customer</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="4801ff48-5059-40c5-ae5d-17ea1e170263">
+          <AttributeID>Is Current</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="32042a2b-1f3c-4066-bd3a-56ce76e8b922">
+          <AttributeID>Insertion Date</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="6aaec74e-d150-4032-99b4-9ce5a7233b50">
+          <AttributeID>Update Date</AttributeID>
+        </Attribute>
+      </Attributes>
+    </Dimension>
+    <Dimension dwd:design-time-name="9aa4a35f-2789-4b47-a260-1566ca7f5d84">
+      <ID>RENTAL FACT</ID>
+      <Name>RENTAL FACT</Name>
+      <DimensionID>RENTAL FACT</DimensionID>
+      <Attributes>
+        <Attribute dwd:design-time-name="bc12ad28-c914-4b70-87a3-e2e62dd9b679">
+          <AttributeID>Rental Id</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="6759b6d2-8394-4858-8daf-7865482958f9">
+          <AttributeID>Id Vehicle</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="09ed371a-2dcf-4bc3-bbc4-03e989034e0e">
+          <AttributeID>Id Date</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="b0387934-c386-4862-a7a0-0891bb4a2493">
+          <AttributeID>Id Customer</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="71ebf885-6fae-4f8e-9147-69a48d6b523e">
+          <AttributeID>Id Promotion</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="dca5f31e-1fcd-4a8c-9de6-662d9182ad23">
+          <AttributeID>Distance</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="9436ec77-d101-4a23-8964-b5fc961016d7">
+          <AttributeID>Duration</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="889fc2e5-5c35-4c61-8aa3-042210b1dc2a">
+          <AttributeID>Profit</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="7d6cbd88-8163-4b19-96df-f87135a1eb3c">
+          <AttributeID>Payment Amout</AttributeID>
+        </Attribute>
+      </Attributes>
+    </Dimension>
+    <Dimension dwd:design-time-name="44be40cd-8f11-438b-9b94-f6d72aeec1f3">
+      <ID>DIM VEHICLE</ID>
+      <Name>DIM VEHICLE</Name>
+      <DimensionID>DIM VEHICLE</DimensionID>
+      <Attributes>
+        <Attribute dwd:design-time-name="e811bb27-d82b-4625-81cb-6bbc304d12cb">
+          <AttributeID>Id Vehicle</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="6821f5bd-7a47-48f3-9cec-890e2fbd047c">
+          <AttributeID>Category</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="d9051513-d335-4ac9-9d8c-524d15a887db">
+          <AttributeID>Year Category</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="875559a3-080a-4d6a-af6d-3213efadc065">
+          <AttributeID>Mileage Category</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="98f68c03-adc7-4168-9085-73edcc97a1f9">
+          <AttributeID>License Plate</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="347cedc2-6ab3-4172-9cec-0e05f3edeeee">
+          <AttributeID>Branch ID</AttributeID>
+        </Attribute>
+      </Attributes>
+    </Dimension>
+    <Dimension dwd:design-time-name="b749c080-d286-45d5-a967-5b02a3377a3c">
+      <ID>DIM BRANCH</ID>
+      <Name>DIM BRANCH</Name>
+      <DimensionID>DIM BRANCH</DimensionID>
+      <Attributes>
+        <Attribute dwd:design-time-name="1b8e3d03-4b60-4e7f-b086-2fa63218b6fe">
+          <AttributeID>Id Branch</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="249fd21e-85d8-48dd-8544-16f4ae5b9517">
+          <AttributeID>Branch Name</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="b6981956-599f-4ddf-853e-a7481cdc13f0">
+          <AttributeID>City</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="45618215-74b9-4094-a34d-76c2a77afaa9">
+          <AttributeID>Region</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="a55728a8-215a-42e9-9ed5-bf6afaff4aeb">
+          <AttributeID>Fleet Size Category</AttributeID>
+        </Attribute>
+      </Attributes>
+      <Hierarchies>
+        <Hierarchy dwd:design-time-name="b6b3b025-3aae-48ff-8f25-2aadb980b193">
+          <HierarchyID>Hierarchy</HierarchyID>
+        </Hierarchy>
+      </Hierarchies>
+    </Dimension>
+  </Dimensions>
+  <MeasureGroups>
+    <MeasureGroup dwd:design-time-name="a8182e7b-c4cc-4693-9f3e-5fc52ac75c39">
+      <ID>RENTAL FACT</ID>
+      <Name>RENTAL FACT</Name>
+      <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+      <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+      <LastProcessed>0001-01-01T00:00:00Z</LastProcessed>
+      <State>Unprocessed</State>
+      <Measures>
+        <Measure dwd:design-time-name="63deffdc-3aa5-41b9-af99-25580393f33b">
+          <ID>Distance</ID>
+          <Name>Distance</Name>
+          <Source dwd:design-time-name="70b4f0d7-545b-4d07-b018-8027317befef">
+            <DataType>Double</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="158de597-8d3c-4642-9f8b-7610e7873b2e">
+              <TableID>dbo_RENTAL_FACT</TableID>
+              <ColumnID>Distance</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="ed3c7463-b4bf-4be0-ae2c-013965f60dbc">
+          <ID>Duration</ID>
+          <Name>Duration</Name>
+          <Source dwd:design-time-name="7f0d9519-5eef-46a5-87a8-0bfa536be081">
+            <DataType>Double</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="49092411-8015-4e85-a559-8a17e5d8843f">
+              <TableID>dbo_RENTAL_FACT</TableID>
+              <ColumnID>Duration</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="930aa5c3-8a3c-459b-9288-889de8efe88e">
+          <ID>Profit</ID>
+          <Name>Profit</Name>
+          <Source dwd:design-time-name="0212535b-94c0-49e2-8e19-e37624a63713">
+            <DataType>Double</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="344f1f58-358f-4b95-9e95-152c344621a9">
+              <TableID>dbo_RENTAL_FACT</TableID>
+              <ColumnID>Profit</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="7ff6bff6-0ef8-4284-b730-5cfa6731d6b3">
+          <ID>Payment Amout</ID>
+          <Name>Payment Amout</Name>
+          <Source dwd:design-time-name="d64ddb56-9380-43f2-b70d-90fb69695661">
+            <DataType>Double</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="1eb27f55-0075-413a-a76a-ddaae3378078">
+              <TableID>dbo_RENTAL_FACT</TableID>
+              <ColumnID>PaymentAmout</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="69617a84-7b16-483b-a0b7-9a92657596ae">
+          <ID>RENTAL FACT Count</ID>
+          <Name>RENTAL FACT Count</Name>
+          <AggregateFunction>Count</AggregateFunction>
+          <Source dwd:design-time-name="e7ab3e6c-5741-43f4-934b-ab3d6ff43c16">
+            <DataType>Integer</DataType>
+            <DataSize>4</DataSize>
+            <Source xsi:type="RowBinding" dwd:design-time-name="05bf05eb-eecd-4ece-b38e-bc559c0c9786">
+              <TableID>dbo_RENTAL_FACT</TableID>
+            </Source>
+          </Source>
+        </Measure>
+      </Measures>
+      <StorageMode>Molap</StorageMode>
+      <ProcessingMode>Regular</ProcessingMode>
+      <Dimensions>
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="0d487064-7a4d-48f5-9862-edff79ee6cad">
+          <CubeDimensionID>DIM PROMOTION</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="7afdfb01-b7a7-4cf0-8c19-7a2835b63458">
+              <AttributeID>Id Promotion</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="d9b4d8c3-289b-4b06-ba07-c8eeaac6eb5a">
+                  <DataType>Integer</DataType>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="eba656a8-8f80-4825-bdbf-a97a180147c2">
+                    <TableID>dbo_RENTAL_FACT</TableID>
+                    <ColumnID>Id_Promotion</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="2b379e38-7630-4785-9df7-f3b00baf02b3">
+          <CubeDimensionID>DIM DATE</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="4d56c5ca-52c1-4c8d-be97-a4c9d5f46d19">
+              <AttributeID>Id Date</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="fca6e8c8-76cd-4aaa-a0fe-0d34370ea823">
+                  <DataType>Integer</DataType>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="06eb1370-38d8-44e2-bce3-bc4d75b89f1e">
+                    <TableID>dbo_RENTAL_FACT</TableID>
+                    <ColumnID>Id_Date</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="efe0497b-00c8-49e5-804a-90bedbc67ffe">
+          <CubeDimensionID>DIM CUSTOMER</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="29550064-6e8d-4b7b-a995-2fa419219288">
+              <AttributeID>Id Customer</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="25e07c80-e3ef-41e0-b98d-0a96ac84547a">
+                  <DataType>Integer</DataType>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="0119b9c8-6210-42f8-a18f-fc16cd27c32b">
+                    <TableID>dbo_RENTAL_FACT</TableID>
+                    <ColumnID>Id_Customer</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+        <Dimension xsi:type="DegenerateMeasureGroupDimension" dwd:design-time-name="2c7a1257-f3f0-43f1-9d38-6c0f26b629fc">
+          <CubeDimensionID>RENTAL FACT</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="7b969888-7940-4586-9c0b-cfd990a01d8b">
+              <AttributeID>Rental Id</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="9dbba574-b554-4ab1-9e35-94fb991e9201">
+                  <DataType>Integer</DataType>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="fec06d83-7123-4fd3-a8f0-33a3a205be87">
+                    <TableID>dbo_RENTAL_FACT</TableID>
+                    <ColumnID>RentalId</ColumnID>
+                  </Source>
+                </KeyColumn>
+                <KeyColumn dwd:design-time-name="3c2fe427-29e1-4082-9ba2-729cd2dec132">
+                  <DataType>Integer</DataType>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="6c651347-a6cd-4613-a9e7-8fdf54e27f07">
+                    <TableID>dbo_RENTAL_FACT</TableID>
+                    <ColumnID>Id_Vehicle</ColumnID>
+                  </Source>
+                </KeyColumn>
+                <KeyColumn dwd:design-time-name="4004ed89-7e60-42b9-91c9-0678cb38f308">
+                  <DataType>Integer</DataType>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="3c217c15-8553-41b5-8c20-729887735b85">
+                    <TableID>dbo_RENTAL_FACT</TableID>
+                    <ColumnID>Id_Date</ColumnID>
+                  </Source>
+                </KeyColumn>
+                <KeyColumn dwd:design-time-name="b4313003-68ba-4982-a0d9-c602725b5f76">
+                  <DataType>Integer</DataType>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="ea74e9d7-348d-46c8-85a5-6a1b0897d677">
+                    <TableID>dbo_RENTAL_FACT</TableID>
+                    <ColumnID>Id_Customer</ColumnID>
+                  </Source>
+                </KeyColumn>
+                <KeyColumn dwd:design-time-name="da888ac9-58ac-4636-a525-b101ce789bda">
+                  <DataType>Integer</DataType>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="c1e40347-8998-4d0c-bc44-2cfae20c7b48">
+                    <TableID>dbo_RENTAL_FACT</TableID>
+                    <ColumnID>Id_Promotion</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="6f938aed-95a7-453c-8b6c-d1e5cc185b4b">
+          <CubeDimensionID>DIM VEHICLE</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="af803619-43ee-41ca-8dd3-2def855700ba">
+              <AttributeID>Id Vehicle</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="c5a3e4f1-ec16-428a-9529-0133e3f13ffd">
+                  <DataType>Integer</DataType>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="31a288ad-b185-4c29-8648-154fa701024e">
+                    <TableID>dbo_RENTAL_FACT</TableID>
+                    <ColumnID>Id_Vehicle</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+        <Dimension xsi:type="ReferenceMeasureGroupDimension" dwd:design-time-name="4176d10f-05e5-4e41-aadf-e0f4fd6a75c3">
+          <CubeDimensionID>DIM BRANCH</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="47b0c2ca-618c-40f1-8489-694baf74a8fa">
+              <AttributeID>Id Branch</AttributeID>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+          <IntermediateCubeDimensionID>DIM VEHICLE</IntermediateCubeDimensionID>
+          <IntermediateGranularityAttributeID>Branch ID</IntermediateGranularityAttributeID>
+          <Materialization>Regular</Materialization>
+          <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+        </Dimension>
+      </Dimensions>
+      <Partitions />
+    </MeasureGroup>
+  </MeasureGroups>
+  <Source dwd:design-time-name="43558a81-b401-42a2-87ef-7fce0a92c220">
+    <DataSourceViewID>Carsharing DW</DataSourceViewID>
+  </Source>
+  <MdxScripts>
+    <MdxScript dwd:design-time-name="8a009957-f6b9-4d43-bd23-30bd9c9e39d2">
+      <ID>MdxScript</ID>
+      <Name>MdxScript</Name>
+      <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+      <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+      <Commands>
+        <Command>
+          <Text>/*
+The CALCULATE command controls the aggregation of leaf cells in the cube.
+If the CALCULATE command is deleted or modified, the data within the cube is affected.
+You should edit this command only if you manually specify how the cube is aggregated.
+*/
+CALCULATE; 
+CREATE MEMBER CURRENTCUBE.[Measures].Tax
+ AS [Measures].[Profit]*0.07, 
+VISIBLE = 1  ; </Text>
+        </Command>
+      </Commands>
+    </MdxScript>
+  </MdxScripts>
+  <Kpis>
+    <Kpi dwd:design-time-name="73718881-88f3-4f73-b7c6-f13eaebece75">
+      <ID>KPI</ID>
+      <Name>RentalGrowthKPI</Name>
+      <AssociatedMeasureGroupID>RENTAL FACT</AssociatedMeasureGroupID>
+      <Value>( [DIM DATE].[Month].CurrentMember.PrevMember, [Measures].[Rental Fact Count] ) * 1.10</Value>
+      <Goal>0.2</Goal>
+      <Status>CASE
+   WHEN KpiValue("PromotionShareKPI") &gt;= KpiGoal("PromotionShareKPI") THEN 1
+   WHEN KpiValue("PromotionShareKPI") &lt; KpiGoal("PromotionShareKPI") 
+        AND KpiValue("PromotionShareKPI") &gt;= 0.15 THEN 0  -- Ostrzeżenie przy 15%
+   ELSE -1
+END</Status>
+      <Trend>CASE
+  WHEN KpiValue("PromotionShareKPI") &gt; ( [DIM DATE].[Month].CurrentMember.PrevMember, KpiValue("PromotionShareKPI") ) THEN 1
+  WHEN KpiValue("PromotionShareKPI") &lt; ( [DIM DATE].[Month].CurrentMember.PrevMember, KpiValue("PromotionShareKPI") ) THEN -1
+  ELSE 0
+END</Trend>
+      <TrendGraphic>Status Arrow - Ascending</TrendGraphic>
+      <StatusGraphic>Traffic Light</StatusGraphic>
+    </Kpi>
+    <Kpi dwd:design-time-name="d8bafabb-9aa2-47a5-a6d7-bf488a177a5c">
+      <ID>KPI 1</ID>
+      <Name>PromotionKPI</Name>
+      <AssociatedMeasureGroupID>RENTAL FACT</AssociatedMeasureGroupID>
+      <Value>IIF( [Measures].[Rental Fact Count] = 0, 0,
+    -- W poniższej linijce musisz podać swój konkretny status promocji!
+    ( [Measures].[Rental Fact Count], [DIM PROMOTION].[Status].&amp;[True] ) 
+    / 
+    [Measures].[Rental Fact Count]
+)</Value>
+      <Goal>0.2</Goal>
+      <Status>CASE
+   WHEN KpiValue("PromotionKPI") &gt;= KpiGoal("PromotionKPI") THEN 1
+   WHEN KpiValue("PromotionKPI") &lt; KpiGoal("PromotionKPI") 
+        AND KpiValue("PromotionKPI") &gt;= 0.15 THEN 0  -- Ostrzeżenie przy 15%
+   ELSE -1
+END</Status>
+      <Trend>CASE
+  WHEN KpiValue("PromotionKPI") &gt; ( [DIM DATE].[Month].CurrentMember.PrevMember, KpiValue("PromotionKPI") ) THEN 1
+  WHEN KpiValue("PromotionKPI") &lt; ( [DIM DATE].[Month].CurrentMember.PrevMember, KpiValue("PromotionShareKPI") ) THEN -1
+  ELSE 0
+END</Trend>
+      <TrendGraphic>Standard Arrow</TrendGraphic>
+      <StatusGraphic>Gauge - Ascending</StatusGraphic>
+    </Kpi>
+  </Kpis>
+</Cube>

@@ -1,0 +1,6 @@
+SELECT TOP (1000) [Id_Date]
+      ,[Year]
+      ,[Month]
+      ,[Date]
+      ,[MonthNo]
+  FROM [carsharingDW].[dbo].[DIM_DATE]

@@ -1,0 +1,10 @@
+SELECT TOP (1000) [Distance]
+      ,[Duration]
+      ,[Profit]
+      ,[PaymentAmout]
+      ,[RentalId]
+      ,[Id_Vehicle]
+      ,[Id_Date]
+      ,[Id_Customer]
+      ,[Id_Promotion]
+  FROM [carsharingDW].[dbo].[RENTAL_FACT] where Id_Date = -1

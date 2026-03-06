@@ -1,0 +1,10 @@
+WITH  
+    MEMBER [Measures].[Srednia Platnosc] AS  
+        IIF([Measures].[Rental Fact Count] = 0, NULL, [Measures].[Payment Amout] / [Measures].[Rental Fact Count]) 
+
+SELECT  
+    { [Measures].[Srednia Platnosc] } ON COLUMNS, 
+    [DIM PROMOTION].[Promotion Percent Category].[Promotion Percent Category].MEMBERS ON ROWS 
+
+FROM [Carsharing DW] 
+WHERE ( [DIM DATE].[Year].&[2018] ) 

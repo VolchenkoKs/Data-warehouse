@@ -1,0 +1,7 @@
+SELECT  
+
+    { [Measures].[Rental Fact Count] } ON COLUMNS, 
+    ORDER( [DIM BRANCH].[Branch Name].[Branch Name].MEMBERS, [Measures].[Rental Fact Count], BDESC ) ON ROWS 
+
+FROM [Carsharing DW] 
+WHERE ( [DIM DATE].[Year].&[2018] ) 

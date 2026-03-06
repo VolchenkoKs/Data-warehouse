@@ -1,0 +1,6 @@
+SELECT  
+    [DIM PROMOTION].[Status].[Status].MEMBERS ON COLUMNS,  
+    [DIM DATE].[Month].Children ON ROWS 
+
+FROM [Carsharing DW] 
+WHERE ( [DIM DATE].[Year].&[2018], [Measures].[Rental Fact Count] ) 

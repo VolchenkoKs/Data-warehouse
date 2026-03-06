@@ -1,0 +1,11 @@
+SELECT  
+    {[Measures].[Profit] } ON COLUMNS, 
+    TOPCOUNT( [DIM BRANCH].[City].[City].MEMBERS, 5, [Measures].[Profit] ) ON ROWS 
+
+FROM [Carsharing DW] 
+
+WHERE (  
+    [DIM DATE].[Year].&[2018], 
+    [DIM PROMOTION].[Status].&[True]  
+
+) 

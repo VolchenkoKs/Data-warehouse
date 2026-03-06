@@ -1,0 +1,292 @@
+﻿<DataSourceView xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ddl2="http://schemas.microsoft.com/analysisservices/2003/engine/2" xmlns:ddl2_2="http://schemas.microsoft.com/analysisservices/2003/engine/2/2" xmlns:ddl100_100="http://schemas.microsoft.com/analysisservices/2008/engine/100/100" xmlns:ddl200="http://schemas.microsoft.com/analysisservices/2010/engine/200" xmlns:ddl200_200="http://schemas.microsoft.com/analysisservices/2010/engine/200/200" xmlns:ddl300="http://schemas.microsoft.com/analysisservices/2011/engine/300" xmlns:ddl300_300="http://schemas.microsoft.com/analysisservices/2011/engine/300/300" xmlns:ddl400="http://schemas.microsoft.com/analysisservices/2012/engine/400" xmlns:ddl400_400="http://schemas.microsoft.com/analysisservices/2012/engine/400/400" xmlns:ddl500="http://schemas.microsoft.com/analysisservices/2013/engine/500" xmlns:ddl500_500="http://schemas.microsoft.com/analysisservices/2013/engine/500/500" xmlns:dwd="http://schemas.microsoft.com/DataWarehouse/Designer/1.0" dwd:design-time-name="91ba2a8a-95e1-4db8-9947-99f83c57c87e" xmlns="http://schemas.microsoft.com/analysisservices/2003/engine">
+  <ID>Carsharing DW</ID>
+  <Name>Carsharing DW</Name>
+  <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+  <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+  <Annotations>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:ShowFriendlyNames</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:CurrentLayout</Name>
+      <Value>_ALL_TABLES_</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:SchemaRestriction</Name>
+      <Value></Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:RetrieveRelationships</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:Layouts</Name>
+      <Value>
+        <Layouts xmlns="">
+          <Diagram>
+            <Name>_ALL_TABLES_</Name>
+            <DiagramLayout />
+            <ShowRelationshipNames>False</ShowRelationshipNames>
+            <UseDiagramDefaultLayout>True</UseDiagramDefaultLayout>
+            <DiagramViewPortLeft>0</DiagramViewPortLeft>
+            <DiagramViewPortTop>0</DiagramViewPortTop>
+            <DiagramBoundingLeft>0</DiagramBoundingLeft>
+            <DiagramBoundingTop>0</DiagramBoundingTop>
+            <DiagramZoom>100</DiagramZoom>
+          </Diagram>
+        </Layouts>
+      </Value>
+    </Annotation>
+  </Annotations>
+  <DataSourceID>Carsharing DW</DataSourceID>
+  <Schema>
+    <xs:schema id="Carsharing_x0020_DW" xmlns="" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop">
+      <xs:element name="Carsharing_x0020_DW" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:design-time-name="cb820826-5f4f-4935-9d21-6fe5a05e7536">
+        <xs:complexType>
+          <xs:choice minOccurs="0" maxOccurs="unbounded">
+            <xs:element name="dbo_DIM_BRANCH" msprop:DbTableName="DIM_BRANCH" msprop:FriendlyName="DIM_BRANCH" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:design-time-name="291e6b6d-bd60-4eb0-b51a-1120d2cef871">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="Id_Branch" msdata:ReadOnly="true" msdata:AutoIncrement="true" msprop:FriendlyName="Id_Branch" msprop:DbColumnName="Id_Branch" msprop:design-time-name="67dcf6df-b5df-47a6-b51a-91f638ed844a" type="xs:int" />
+                  <xs:element name="BranchName" msprop:FriendlyName="BranchName" msprop:DbColumnName="BranchName" msprop:design-time-name="071e701b-15d7-48a2-877a-28789874a6ea" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="50" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="City" msprop:FriendlyName="City" msprop:DbColumnName="City" msprop:design-time-name="652b66c2-a124-4bb8-95e8-bd672b03101e" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="30" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="Region" msprop:FriendlyName="Region" msprop:DbColumnName="Region" msprop:design-time-name="08b8afc4-1cf0-49f8-b1d6-6b6715ee620f" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="30" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="fleetSizeCategory" msprop:FriendlyName="fleetSizeCategory" msprop:DbColumnName="fleetSizeCategory" msprop:design-time-name="143e1e72-9321-4b19-b1af-a17456c0aa27" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="50" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_DIM_CUSTOMER" msprop:DbTableName="DIM_CUSTOMER" msprop:FriendlyName="DIM_CUSTOMER" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:design-time-name="aca8e668-7c8d-40b0-a28f-09be89126a3b">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="Id_Customer" msdata:ReadOnly="true" msdata:AutoIncrement="true" msprop:FriendlyName="Id_Customer" msprop:DbColumnName="Id_Customer" msprop:design-time-name="e2b821e0-4fc9-4367-a3c3-2d5441629e1c" type="xs:int" />
+                  <xs:element name="CustomerPESEL" msprop:FriendlyName="CustomerPESEL" msprop:DbColumnName="CustomerPESEL" msprop:design-time-name="835ad32f-63d2-4d8b-a43b-c57cf02c4232" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="11" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="NameAndSurname" msprop:FriendlyName="NameAndSurname" msprop:DbColumnName="NameAndSurname" msprop:design-time-name="f48670d9-3800-4ca2-bd1a-175a037952ad" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="100" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="AgeCategory" msprop:FriendlyName="AgeCategory" msprop:DbColumnName="AgeCategory" msprop:design-time-name="dfd91dd0-fbaf-4486-af89-08dfc31e1e9f" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="20" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="Email" msprop:FriendlyName="Email" msprop:DbColumnName="Email" msprop:design-time-name="843815e9-1431-4609-9c19-7c5b74277cae" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="30" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="Phone" msprop:FriendlyName="Phone" msprop:DbColumnName="Phone" msprop:design-time-name="9d596e6f-f98a-4a04-834c-b3bd350fc150" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="20" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="RegistrationDate" msprop:FriendlyName="RegistrationDate" msprop:DbColumnName="RegistrationDate" msprop:design-time-name="4fa97240-351f-48c1-91c3-79040b0df935" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="10" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="IsRegularCustomer" msprop:FriendlyName="IsRegularCustomer" msprop:DbColumnName="IsRegularCustomer" msprop:design-time-name="d6d71def-ca74-49d5-ae2e-112eb002d43c" type="xs:boolean" minOccurs="0" />
+                  <xs:element name="IsCurrent" msprop:FriendlyName="IsCurrent" msprop:DbColumnName="IsCurrent" msprop:design-time-name="7e9ade8d-9e11-4bc1-99b8-c29662a55001" type="xs:boolean" minOccurs="0" />
+                  <xs:element name="InsertionDate" msprop:FriendlyName="InsertionDate" msprop:DbColumnName="InsertionDate" msprop:design-time-name="e1070237-f70a-4b88-bb4f-4fee992b60fc" type="xs:dateTime" minOccurs="0" />
+                  <xs:element name="UpdateDate" msprop:FriendlyName="UpdateDate" msprop:DbColumnName="UpdateDate" msprop:design-time-name="3956b42f-f8cf-478c-baf2-212a0e431a61" type="xs:dateTime" minOccurs="0" />
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_DIM_DATE" msprop:DbTableName="DIM_DATE" msprop:FriendlyName="DIM_DATE" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:design-time-name="b675487b-a6af-4f30-a9a6-4b224d6c6309">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="Id_Date" msdata:ReadOnly="true" msdata:AutoIncrement="true" msprop:FriendlyName="Id_Date" msprop:DbColumnName="Id_Date" msprop:design-time-name="c784d4eb-22ec-4938-87e7-6eec2491820e" type="xs:int" />
+                  <xs:element name="Year" msprop:FriendlyName="Year" msprop:DbColumnName="Year" msprop:design-time-name="670fde0f-0920-42c4-bc53-bd86137453ec" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="4" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="Month" msprop:FriendlyName="Month" msprop:DbColumnName="Month" msprop:design-time-name="c661df51-1b0b-42e4-85c2-7c441b63a3c3" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="10" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="Date" msprop:FriendlyName="Date" msprop:DbColumnName="Date" msprop:design-time-name="5e0e0b45-26a2-4ef4-8fe7-080dba7c720c" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="10" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="MonthNo" msprop:FriendlyName="MonthNo" msprop:DbColumnName="MonthNo" msprop:design-time-name="4c8c3bd4-f914-436b-91f1-5f948c03a765" type="xs:unsignedByte" minOccurs="0" />
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_DIM_PROMOTION" msprop:DbTableName="DIM_PROMOTION" msprop:FriendlyName="DIM_PROMOTION" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:design-time-name="700a31a0-ef72-42bb-92dc-380342f20993">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="Id_Promotion" msdata:ReadOnly="true" msdata:AutoIncrement="true" msprop:FriendlyName="Id_Promotion" msprop:DbColumnName="Id_Promotion" msprop:design-time-name="bb12bc97-0fad-4e50-ad14-a6731b340a44" type="xs:int" />
+                  <xs:element name="PromotionCode" msprop:FriendlyName="PromotionCode" msprop:DbColumnName="PromotionCode" msprop:design-time-name="bde64f8a-f1e1-4d76-967d-0a8d7aef94af" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="50" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="PromotionPercentCategory" msprop:FriendlyName="PromotionPercentCategory" msprop:DbColumnName="PromotionPercentCategory" msprop:design-time-name="bdd38c89-547d-4062-ad22-82cbf1ce3ae8" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="50" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="Status" msprop:FriendlyName="Status" msprop:DbColumnName="Status" msprop:design-time-name="994f02d7-0c49-4772-9a4e-d34c85754497" type="xs:boolean" minOccurs="0" />
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_DIM_VEHICLE" msprop:DbTableName="DIM_VEHICLE" msprop:FriendlyName="DIM_VEHICLE" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:design-time-name="05aad990-fcac-4db9-952d-ae059d29e11c">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="Id_Vehicle" msdata:ReadOnly="true" msdata:AutoIncrement="true" msprop:FriendlyName="Id_Vehicle" msprop:DbColumnName="Id_Vehicle" msprop:design-time-name="d14600b1-282b-4e49-a928-42181b0c6785" type="xs:int" />
+                  <xs:element name="Category" msprop:FriendlyName="Category" msprop:DbColumnName="Category" msprop:design-time-name="cf3e579a-923c-4932-be16-faf3112f6991" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="20" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="YearCategory" msprop:FriendlyName="YearCategory" msprop:DbColumnName="YearCategory" msprop:design-time-name="039e579d-d787-4169-9fd7-147a068dce5d" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="20" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="MileageCategory" msprop:FriendlyName="MileageCategory" msprop:DbColumnName="MileageCategory" msprop:design-time-name="e30f63c4-f37c-4301-8bc5-edda38b95558" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="30" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="LicensePlate" msprop:FriendlyName="LicensePlate" msprop:DbColumnName="LicensePlate" msprop:design-time-name="dbc9d7e7-c3c9-4d29-bad7-86d1a4cc4784" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="50" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="BranchID" msprop:FriendlyName="BranchID" msprop:DbColumnName="BranchID" msprop:design-time-name="6b7b5a04-4648-4a8a-9fdc-be3c3ba7fe91" type="xs:int" minOccurs="0" />
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_RENTAL_FACT" msprop:DbTableName="RENTAL_FACT" msprop:FriendlyName="RENTAL_FACT" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:design-time-name="c2f166ed-0af6-414a-ad65-933acc802ee6">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="Distance" msprop:FriendlyName="Distance" msprop:DbColumnName="Distance" msprop:design-time-name="9f640c86-fb6c-4756-9af6-cb0e8488e444" type="xs:decimal" minOccurs="0" />
+                  <xs:element name="Duration" msprop:FriendlyName="Duration" msprop:DbColumnName="Duration" msprop:design-time-name="f162945e-58c8-43d1-a7df-5dbbdb8e9b7d" type="xs:decimal" minOccurs="0" />
+                  <xs:element name="Profit" msprop:FriendlyName="Profit" msprop:DbColumnName="Profit" msprop:design-time-name="c8d93c7f-8501-41b6-9579-ad278f5136d4" type="xs:decimal" minOccurs="0" />
+                  <xs:element name="PaymentAmout" msprop:FriendlyName="PaymentAmout" msprop:DbColumnName="PaymentAmout" msprop:design-time-name="3fb63863-1acb-4102-bcc2-4fbc08bb4b48" type="xs:decimal" minOccurs="0" />
+                  <xs:element name="RentalId" msprop:FriendlyName="RentalId" msprop:DbColumnName="RentalId" msprop:design-time-name="31ec3996-4b4e-4f8a-8bc2-c74797ca20ea" type="xs:int" />
+                  <xs:element name="Id_Vehicle" msprop:FriendlyName="Id_Vehicle" msprop:DbColumnName="Id_Vehicle" msprop:design-time-name="f2d8c47a-8b4e-4275-a213-a3c5b5200782" type="xs:int" />
+                  <xs:element name="Id_Date" msprop:FriendlyName="Id_Date" msprop:DbColumnName="Id_Date" msprop:design-time-name="e18f93c8-ffed-454a-af6b-2dae1d7e9f63" type="xs:int" />
+                  <xs:element name="Id_Customer" msprop:FriendlyName="Id_Customer" msprop:DbColumnName="Id_Customer" msprop:design-time-name="bf058aa2-fca9-4d67-a9d2-3a339e32a96c" type="xs:int" />
+                  <xs:element name="Id_Promotion" msprop:FriendlyName="Id_Promotion" msprop:DbColumnName="Id_Promotion" msprop:design-time-name="d53dc6a8-f5d3-43f0-81a0-3d1ab6d0584c" type="xs:int" />
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+          </xs:choice>
+        </xs:complexType>
+        <xs:unique name="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//dbo_DIM_BRANCH" />
+          <xs:field xpath="Id_Branch" />
+        </xs:unique>
+        <xs:unique name="dbo_DIM_CUSTOMER_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//dbo_DIM_CUSTOMER" />
+          <xs:field xpath="Id_Customer" />
+        </xs:unique>
+        <xs:unique name="dbo_DIM_DATE_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//dbo_DIM_DATE" />
+          <xs:field xpath="Id_Date" />
+        </xs:unique>
+        <xs:unique name="dbo_DIM_PROMOTION_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//dbo_DIM_PROMOTION" />
+          <xs:field xpath="Id_Promotion" />
+        </xs:unique>
+        <xs:unique name="dbo_DIM_VEHICLE_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//dbo_DIM_VEHICLE" />
+          <xs:field xpath="Id_Vehicle" />
+        </xs:unique>
+        <xs:unique name="dbo_RENTAL_FACT_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//dbo_RENTAL_FACT" />
+          <xs:field xpath="RentalId" />
+          <xs:field xpath="Id_Vehicle" />
+          <xs:field xpath="Id_Date" />
+          <xs:field xpath="Id_Customer" />
+          <xs:field xpath="Id_Promotion" />
+        </xs:unique>
+        <xs:keyref name="FK__RENTAL_FA__Id_Cu__440B1D61" refer="dbo_DIM_CUSTOMER_Constraint1">
+          <xs:selector xpath=".//dbo_RENTAL_FACT" />
+          <xs:field xpath="Id_Customer" />
+        </xs:keyref>
+        <xs:keyref name="FK__RENTAL_FA__Id_Da__4316F928" refer="dbo_DIM_DATE_Constraint1">
+          <xs:selector xpath=".//dbo_RENTAL_FACT" />
+          <xs:field xpath="Id_Date" />
+        </xs:keyref>
+        <xs:keyref name="FK__RENTAL_FA__Id_Pr__44FF419A" refer="dbo_DIM_PROMOTION_Constraint1">
+          <xs:selector xpath=".//dbo_RENTAL_FACT" />
+          <xs:field xpath="Id_Promotion" />
+        </xs:keyref>
+        <xs:keyref name="FK__RENTAL_FA__Id_Ve__4222D4EF" refer="dbo_DIM_VEHICLE_Constraint1">
+          <xs:selector xpath=".//dbo_RENTAL_FACT" />
+          <xs:field xpath="Id_Vehicle" />
+        </xs:keyref>
+        <xs:keyref name="FK__DIM_VEHIC__Branc__3F466844" refer="Constraint1">
+          <xs:selector xpath=".//dbo_DIM_VEHICLE" />
+          <xs:field xpath="BranchID" />
+        </xs:keyref>
+      </xs:element>
+    </xs:schema>
+    <Carsharing_x0020_DW xmlns="" />
+  </Schema>
+</DataSourceView>

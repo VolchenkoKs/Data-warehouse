@@ -1,0 +1,13 @@
+WITH  
+
+    MEMBER [Measures].[Poprzedni Miesiac] AS  
+        ( [DIM DATE].[Month].CurrentMember.PrevMember, [Measures].[Rental Fact Count] ) 
+
+    MEMBER [Measures].[Zmiana] AS  
+
+        [Measures].[Rental Fact Count] - [Measures].[Poprzedni Miesiac] 
+SELECT  
+    { [Measures].[Rental Fact Count], [Measures].[Poprzedni Miesiac], [Measures].[Zmiana] } ON COLUMNS, 
+    [DIM VEHICLE].[Category].[Category].MEMBERS ON ROWS 
+FROM [Carsharing DW] 
+WHERE ( [DIM DATE].[Year].&[2018], [DIM DATE].[Month].&[November] ) 

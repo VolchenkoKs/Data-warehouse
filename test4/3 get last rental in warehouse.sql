@@ -1,0 +1,1 @@
+SELECT TOP 1 * FROM [dbo].[RENTAL_FACT] ORDER BY [RentalId] DESC

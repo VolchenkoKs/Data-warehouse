@@ -1,0 +1,25 @@
+WITH  
+
+    MEMBER [Measures].[Srednia Dlugosc] AS  
+        IIF([Measures].[Rental Fact Count] = 0, NULL, [Measures].[Duration] / [Measures].[Rental Fact Count]) 
+    MEMBER [Measures].[Srednia Dlugosc Prev] AS  
+ ( [DIM DATE].[Month].CurrentMember.PrevMember, [Measures].[Srednia Dlugosc] ) 
+
+    MEMBER [Measures].[Sredni Dystans] AS  
+        IIF([Measures].[Rental Fact Count] = 0, NULL, [Measures].[Distance] / [Measures].[Rental Fact Count]) 
+
+    MEMBER [Measures].[Sredni Dystans Prev] AS  
+        ( [DIM DATE].[Month].CurrentMember.PrevMember, [Measures].[Sredni Dystans] ) 
+SELECT  
+
+    {  
+
+      [Measures].[Srednia Dlugosc],  
+      [Measures].[Srednia Dlugosc Prev], 
+      [Measures].[Sredni Dystans],    
+      [Measures].[Sredni Dystans Prev]  
+    } ON COLUMNS, 
+    [DIM DATE].[Month].Children ON ROWS 
+
+FROM [Carsharing DW] 
+WHERE ( [DIM DATE].[Year].&[2018] ) 
